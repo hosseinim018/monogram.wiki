@@ -1,5 +1,3 @@
-# Type System
-
 ## Overview
 
 The `monoTypes/` directory contains Python classes that mirror the [Telegram Bot API types](https://core.telegram.org/bots/api#available-types). Every type inherits from `BaseType`, which provides a consistent way to build objects from API JSON and to access fields by attribute or key. This keeps the codebase aligned with the official API and makes it straightforward to add or update types when Telegram’s documentation changes.
